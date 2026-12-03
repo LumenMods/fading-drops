@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "fadingdrops",
+	"version": "${version}",
+	"name": "Fading Drops",
+	"description": "Dropped items blink before they despawn.",
+	"authors": [
+		"LumenMods"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/fading-drops"
+	},
+	"license": "MIT",
+	"icon": "assets/fadingdrops/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"dev.lumen.fadingdrops.FadingDrops"
+		],
+		"client": [
+			"dev.lumen.fadingdrops.client.FadingDropsClient"
+		]
+	},
+	"mixins": [
+		"fadingdrops.mixins.json",
+		{
+			"config": "fadingdrops.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25"
+	}
+}
