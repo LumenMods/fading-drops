@@ -8,7 +8,8 @@
 		"LumenMods"
 	],
 	"contact": {
-		"homepage": "https://modrinth.com/mod/fading-drops"
+		"homepage": "https://modrinth.com/mod/fading-drops",
+		"sources": "https://github.com/LumenMods/fading-drops"
 	},
 	"license": "MIT",
 	"icon": "assets/fadingdrops/icon.png",
