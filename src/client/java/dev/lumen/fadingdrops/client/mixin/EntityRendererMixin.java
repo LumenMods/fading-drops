@@ -1,5 +1,6 @@
 package dev.lumen.fadingdrops.client.mixin;
 
+import com.llamalad7.mixinextras.sugar.Local;
 import dev.lumen.fadingdrops.client.FadingDropsClient;
 import dev.lumen.fadingdrops.client.FadingDropsConfig;
 import net.minecraft.client.Minecraft;
@@ -30,7 +31,7 @@ public abstract class EntityRendererMixin {
         return item.getAge();
     }
     @Inject(at = @At("HEAD"), method = "shouldRender", cancellable = true)
-    private void fadingdrops$hideItems(Entity entity, Frustum culler, double camX, double camY, double camZ, float partialTicks, CallbackInfoReturnable<Boolean> cir) {
+    private void fadingdrops$hideItems(CallbackInfoReturnable<Boolean> cir, @Local(argsOnly = true) Entity entity) {
         FadingDropsConfig config = FadingDropsClient.CONFIG;
         if (config.enabled == false) {
             return;
